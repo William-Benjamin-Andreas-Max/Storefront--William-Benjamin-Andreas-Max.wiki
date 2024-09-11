@@ -1,3 +1,0 @@
-# EntryPoint
-
-### test test
