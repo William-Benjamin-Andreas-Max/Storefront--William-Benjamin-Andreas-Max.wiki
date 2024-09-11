@@ -4,10 +4,10 @@
     - Fødte leder
     
 
-### 2. Lead Programmer
+### 2. Lead Programmer / 
     - JS (White Will.i.am)
     - SCSS (Maximus Proximus
     - HTML (Benjamin)
 
 ### 3. Project Manager / Benjamin
-    - Struktureret & organiseret
+    - Struktureret, Organiseret & Kontant
