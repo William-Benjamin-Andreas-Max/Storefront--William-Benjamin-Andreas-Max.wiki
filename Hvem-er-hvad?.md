@@ -1,7 +1,7 @@
 # Roller
 
 ### 1. Project Owner / Maximus Proximus
-    - Fordi han gern ville
+    - Fødte leder
     
 
 ### 2. Lead Programmer
