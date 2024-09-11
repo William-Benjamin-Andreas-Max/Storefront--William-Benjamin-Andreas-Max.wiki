@@ -1,7 +1,10 @@
 # Roller
 
-### 1. Project Owner / Maximus Proximus
-    - Fødte leder
+### 1. Project Owner / Maximus
+    - Født leder
+    - Projekt designer
+
+
     
 
 ### 2. Lead Programmer / 
