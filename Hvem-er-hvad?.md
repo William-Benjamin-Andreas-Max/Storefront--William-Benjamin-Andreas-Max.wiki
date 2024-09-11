@@ -1,8 +1,8 @@
 # Roller
 
-### 1. Owner/Costumer
+### 1. Project Owner
     - Maximus Proximus 
-      Udseendet 
+      
 
 ### 2. Lead Programmer
 
