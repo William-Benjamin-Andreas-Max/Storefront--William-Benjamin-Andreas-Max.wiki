@@ -9,4 +9,4 @@
     - HTML (Benjamin)
 
 ### 3. Project Manager / Benjamin
-    - Struktureret & 
+    - Struktureret & organiseret
