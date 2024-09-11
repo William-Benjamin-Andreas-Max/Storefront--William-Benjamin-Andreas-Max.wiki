@@ -1,10 +1,12 @@
 # Roller
 
-### 1. Project Owner
-    - Maximus Proximus 
-   *Tildelt rolle fordi*
-      uvident
+### 1. Project Owner / Maximus Proximus
+    
 
 ### 2. Lead Programmer
+    - JS (White Will.i.am)
+    - SCSS (Maximus Proximus
+    - HTML (Benjamin)
 
-### 3. Project Manager
+### 3. Project Manager / Benjamin
+    - Struktureret & 
