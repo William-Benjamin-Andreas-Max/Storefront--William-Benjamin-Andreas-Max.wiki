@@ -9,3 +9,9 @@ Recommended item at checkout
 Show policy site
 
 on hover for categories 
+
+loading screen
+
+no finds found
+
+Show a review when hover on stars
